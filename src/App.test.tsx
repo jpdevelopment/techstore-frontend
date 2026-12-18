@@ -9,5 +9,3 @@ describe('App', () => {
         expect(screen.getByRole('heading', { name: 'TechStore App' })).toBeInTheDocument();
     });
 });
-
-console.log('test');
