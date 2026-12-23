@@ -1,11 +1,11 @@
 import { render, screen } from '@testing-library/react';
-import { describe, it, expect } from 'vitest';
+import { it, expect } from 'vitest';
 import App from './App';
 
-describe('App', () => {
-    it('muestra el título de la aplicación', () => {
-        render(<App />);
+import { mockProducts } from './features/products/mock-products';
 
-        expect(screen.getByRole('heading', { name: 'TechStore App' })).toBeInTheDocument();
-    });
+it('muestra una tarjeta por cada producto', () => {
+    render(<App />);
+
+    expect(screen.getAllByRole('article')).toHaveLength(mockProducts.length);
 });
