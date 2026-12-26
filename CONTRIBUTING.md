@@ -56,3 +56,12 @@ Cada PR ejecuta el workflow `CI` (`.github/workflows/ci.yml`): instala dependenc
 - La rama del PR debe estar actualizada con `main` antes de fusionar.
 - Solo se permite squash merge y el historial es lineal.
 - No se permite force push ni borrar `main`.
+
+## Despliegue
+
+Cada merge a `main` ejecuta el job `deploy-staging`: publica en staging el mismo artefacto
+que superó los checks y verifica que el sitio responde.
+
+- Las credenciales son secretos del entorno `staging` (Settings → Environments).
+- Solo `main` puede desplegar a staging.
+- Un cambio queda "desplegado en staging" cuando el job termina en verde.
