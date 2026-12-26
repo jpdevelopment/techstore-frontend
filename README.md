@@ -23,3 +23,5 @@ Requisitos: la versión de Node indicada en `.nvmrc`.
 | `npm run build`  | Compila para producción                            |
 | `npm run check`  | Lint, formato y tipos (lo mismo que ejecuta el CI) |
 | `npm run format` | Da formato al código                               |
+
+Staging: https://techstore-staging-frontend.netlify.app/
